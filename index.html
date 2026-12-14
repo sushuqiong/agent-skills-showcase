@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="sushuqiong 的 13 个公开 Agent Skills：医学科研、知识写作、可靠 Agent、微信小程序与视觉创作。">
+  <meta name="theme-color" content="#f2f0e9">
+  <title>Skill Atelier — sushuqiong</title>
+  <link rel="stylesheet" href="assets/showcase.css">
+</head>
+<body>
+<a class="skip" href="#catalog">跳到 Skill 目录</a>
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Skill Atelier 首页"><span class="brand-mark">SQ</span><span>SKILL ATELIER<small>RESEARCH × WRITING × CREATIVE CODE</small></span></a>
+  <nav aria-label="主导航"><a href="#catalog">目录</a><a href="#principles">方法</a><a href="audit-2026-12.md">审查</a><a class="nav-git" href="https://github.com/sushuqiong">GitHub ↗</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker"><span>OPEN COLLECTION</span><span>2026 EDITION</span></p>
+      <h1>把研究工作流，<br>做成<span>可复用的作品。</span></h1>
+      <p class="intro">不是提示词堆放处。这里每个 Skill 都围绕真实任务组织：明确的输入、可执行的流程、渐进加载的资源，以及不夸大验证范围的质量边界。</p>
+      <div class="hero-actions"><a class="button dark" href="#catalog">探索 13 个 Skills <b>↓</b></a><a class="button light" href="https://github.com/sushuqiong/render-ascii-canvas">查看最新发布 ↗</a></div>
+      <dl class="metrics"><div><dt>13</dt><dd>公开 Skills</dd></div><div><dt>04</dt><dd>实践领域</dd></div><div><dt>01</dt><dd>统一质量基线</dd></div></dl>
+    </div>
+    <div class="hero-art" aria-label="由研究、写作、可靠性与视觉创作组成的作品集图解">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="atelier-card card-a"><span>01 / RESEARCH</span><b>Evidence<br>before prose.</b><i>PubMed · MR · RNA-seq</i></div>
+      <div class="atelier-card card-b"><span>02 / RELIABILITY</span><b>Done is not<br>the same as called.</b><i>Observe → Reconcile → Close</i></div>
+      <div class="atelier-card card-c"><span>03 / NEW RELEASE</span><div class="ascii-glyph">·:-=+*#%@<br>░▒▓█▓▒░<br>·:-=+*#%@</div><i>RENDER / ASCII / CANVAS</i></div>
+      <span class="art-note">A LIVING INDEX<br>OF PRACTICAL AI CRAFT</span>
+    </div>
+  </section>
+  <section class="marquee" aria-label="作品集特点"><div>REAL WORKFLOWS <i>✳</i> ORIGINAL IMPLEMENTATIONS <i>✳</i> EXPLICIT QUALITY GATES <i>✳</i> BEAUTIFUL, USEFUL DEMOS <i>✳</i></div></section>
+  <section class="catalog" id="catalog">
+    <div class="section-heading"><div><p class="kicker">THE COMPLETE INDEX</p><h2>找到适合你下一步的工具。</h2></div><p>按领域筛选，或搜索任务、技术和方法。卡片同时连接源代码与独立展示页。</p></div>
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="按领域筛选">
+        <button class="filter active" data-filter="all" aria-pressed="true">全部 <span>13</span></button>
+        <button class="filter" data-filter="research" aria-pressed="false">医学科研 <span>5</span></button>
+        <button class="filter" data-filter="writing" aria-pressed="false">写作复盘 <span>2</span></button>
+        <button class="filter" data-filter="engineering" aria-pressed="false">产品工程 <span>3</span></button>
+        <button class="filter" data-filter="visual" aria-pressed="false">视觉创作 <span>3</span></button>
+      </div>
+      <label class="search"><span class="sr-only">搜索 Skills</span><input id="search" type="search" placeholder="搜索 Skill、PubMed、MR、Canvas…" autocomplete="off"><kbd>/</kbd></label>
+    </div>
+    <p class="result-count" id="result-count" aria-live="polite">显示全部 13 个 Skills</p>
+    <div class="skill-grid" id="skill-grid"></div>
+    <div class="empty" id="empty" hidden><b>没有匹配的 Skill</b><p>试试更短的关键词，或清除领域筛选。</p><button id="reset">重置目录</button></div>
+    <noscript><p>此目录需要 JavaScript 进行筛选。你也可以在 <a href="https://github.com/sushuqiong?tab=repositories">GitHub 仓库列表</a> 中浏览全部项目。</p></noscript>
+  </section>
+  <section class="principles" id="principles">
+    <div class="principles-title"><p class="kicker">THE QUALITY BASELINE</p><h2>好 Skill，不只是<br>一份长提示词。</h2><p>借鉴成熟开源项目的工程习惯，但每个项目保留自己的问题、方法和视觉语言。</p></div>
+    <div class="principle-list">
+      <article><span>01</span><div><h3>主流程轻，专业知识深</h3><p>SKILL.md 负责触发、路由与硬门禁；专题经验、模板和脚本按需加载，避免每次任务都背上全部上下文。</p></div></article>
+      <article><span>02</span><div><h3>真实证据，范围透明</h3><p>测试、人工评测、实时数据库与真实设备验证分开记录。没有运行就不写“通过”，没有权限就不复制。</p></div></article>
+      <article><span>03</span><div><h3>展示页也是产品的一部分</h3><p>每个项目有独立视觉、快速开始与源码入口；既有交互页面被保留。统一品质，不统一成模板脸。</p></div></article>
+      <article><span>04</span><div><h3>推广建立在可验证价值上</h3><p>清楚的英文简介、真实 Demo、版本记录与高质量案例优先于刷 Star、批量 Spam 或虚假徽章。</p></div></article>
+    </div>
+  </section>
+  <section class="audit-banner"><div><p class="kicker">OPEN MAINTENANCE</p><h2>逐项对标，持续打磨。</h2><p>查看 13 个公开 Skill 的对标项目、已完成整改和下一阶段推广路线。</p></div><a class="button dark" href="audit-2026-12.md">阅读审查与推广报告 ↗</a></section>
+</main>
+<footer><div class="brand"><span class="brand-mark">SQ</span><span>SKILL ATELIER</span></div><p>Designed & maintained by <a href="https://github.com/sushuqiong">sushuqiong</a>.</p><a href="#top">回到顶部 ↑</a></footer>
+<script src="assets/catalog.js"></script><script src="assets/app.js"></script>
+</body>
+</html>
