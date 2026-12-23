@@ -7,6 +7,7 @@ Research workflows, evidence-aware writing, reliable agents, WeChat mini-program
 ## Explore
 
 - **Portfolio:** https://sushuqiong.github.io/agent-skills-showcase/
+- **Bilingual launch / 中英文首发：** [Launch page](https://sushuqiong.github.io/agent-skills-showcase/launch-2026-12.html) · [GitHub copy](LAUNCH-2026-12.md)
 - **Latest release:** [Render ASCII Canvas](https://github.com/sushuqiong/render-ascii-canvas)
 - **Audit and promotion roadmap:** [audit-2026-12.md](audit-2026-12.md)
 
